@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>FoodFlex | Commander en ligne</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Space+Mono&display=swap" rel="stylesheet">
+    <script type="importmap">
+    {
+        "imports": {
+            "gsap": "https://esm.sh/gsap@3.12.2",
+            "swiper": "https://esm.sh/swiper@10.2.0"
+        }
+    }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10.2.0/swiper-bundle.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <div class="logo">FoodFlex</div>
+            <nav>
+                <a href="#" class="active">Menu</a>
+                <a href="#">Restaurants</a>
+                <a href="#">Favoris</a>
+                <a href="#">Mon Compte</a>
+            </nav>
+            <button class="cart-btn">
+                <span class="cart-count">0</span>
+                🛒
+            </button>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Categories Slider -->
+            <div class="categories-slider swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide category-item">🍕 Pizza</div>
+                    <div class="swiper-slide category-item">🍔 Burgers</div>
+                    <div class="swiper-slide category-item">🍜 Asiatique</div>
+                    <div class="swiper-slide category-item">🥗 Healthy</div>
+                    <div class="swiper-slide category-item">🥪 Sandwichs</div>
+                    <div class="swiper-slide category-item">🍣 Sushi</div>
+                </div>
+            </div>
+
+            <!-- Featured Items -->
+            <section class="featured">
+                <h2>Populaire aujourd'hui</h2>
+                <div class="food-grid">
+                    <!-- Food items will be dynamically added here -->
+                </div>
+            </section>
+
+            <!-- Cart Overlay -->
+            <div class="cart-overlay">
+                <div class="cart-content">
+                    <h3>Votre commande</h3>
+                    <div class="cart-items">
+                        <!-- Cart items will be added here -->
+                    </div>
+                    <div class="cart-total">
+                        <span>Total</span>
+                        <span class="total-amount">0.00 €</span>
+                    </div>
+                    <button class="checkout-btn">Commander</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav">
+            <a href="#" class="active">
+                <span class="icon">🏠</span>
+                <span>Accueil</span>
+            </a>
+            <a href="#">
+                <span class="icon">🔍</span>
+                <span>Rechercher</span>
+            </a>
+            <a href="#">
+                <span class="icon">❤️</span>
+                <span>Favoris</span>
+            </a>
+            <a href="#">
+                <span class="icon">👤</span>
+                <span>Profil</span>
+            </a>
+        </nav>
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
+
